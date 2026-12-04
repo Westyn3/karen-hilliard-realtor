@@ -1,13 +1,12 @@
 ---
 title: Best Lake Lanier Real Estate Agent for Buyers | Karen Hilliard
+seo_title: "Lake Lanier Real Estate Agent for Buyers"
 date: 2026-12-02 06:00:00 -0500
 city: Lake Lanier
-description: Buying a Lake Lanier home? Discover why Karen Hilliard and The
-  Legacy Team are trusted local experts for waterfront homes, luxury properties,
-  docks, and off-market opportunities.
+description: "Buying on Lake Lanier? Karen Hilliard and The Legacy Team know the waterfront homes, docks, luxury properties and off-market opportunities."
 image: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLEVrHGHpoTszhG6PrPJH17vZaI_mLN0Vh5MCibzAniA&s=10
 ---
-# Why Choose Karen Hilliard as Your Lake Lanier Real Estate Agent?
+## Why Choose Karen Hilliard as Your Lake Lanier Real Estate Agent?
 
 **Buying a home on Lake Lanier? Work with a REALTOR® who doesn't just sell lakefront homes—she knows what it's like to live on the lake!**
 
