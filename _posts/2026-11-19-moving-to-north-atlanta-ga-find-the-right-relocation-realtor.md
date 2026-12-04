@@ -1,12 +1,11 @@
 ---
 title: Moving to North Atlanta GA? Find the Right Relocation Realtor
+seo_title: "Moving to North Atlanta? Relocation Guide"
 date: 2026-11-19 11:44:00 -0500
-description: Relocating to North Atlanta from out of state? Karen Hilliard and
-  The Legacy Team help buyers find homes with virtual tours, local expertise,
-  and strong negotiation.
+description: "Relocating to North Atlanta from out of state? Karen Hilliard and The Legacy Team help with virtual tours, local know-how and strong negotiation."
 image: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxqfrWP0__N14TNHojfO5NqUTPbYdKGHFslwCAHspOVA&s=10
 ---
-# Moving to North Atlanta from Out of State? The Right Real Estate Team Can Make All the Difference
+## Moving to North Atlanta from Out of State? The Right Real Estate Team Can Make All the Difference
 
 **Relocating to North Atlanta, Georgia? Choosing the right real estate agent could mean the difference between finding your dream home and missing out on it!**
 

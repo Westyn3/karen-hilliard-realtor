@@ -1,12 +1,11 @@
 ---
 title: Inherited a Home in North Georgia? Sell Fast or List on MLS
+seo_title: "Selling an Inherited Home in North Georgia"
 date: 2026-11-20 07:00:00 -0500
-description: Inherited a home in Gainesville or North Atlanta? Karen Hilliard
-  and The Legacy Team help families sell inherited properties as-is to investors
-  or through professional MLS marketing.
+description: "Inherited a home in Gainesville or North Atlanta? Karen Hilliard helps families sell as-is to an investor or list it on the MLS for top dollar."
 image: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK_zR-9rxo2lzKj03QvjrNUf5oXBA9Fw7owcGmMd3C7Q&s=10
 ---
-# Inherited a Home in North Georgia? How to Sell Quickly, Easily, and for the Best Possible Price
+## Inherited a Home in North Georgia? How to Sell Quickly, Easily, and for the Best Possible Price
 
 **Inherited a home in Gainesville, Lake Lanier, or North Atlanta? You have options, and selling the property doesn't have to be overwhelming.**
 

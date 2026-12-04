@@ -21,10 +21,11 @@ collections:
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     sortable_fields: ["date", "title"]
     fields:
-      - { label: "Title", name: "title", widget: "string", hint: "Include a city or 'Lake Lanier' when it fits — it helps Google." }
+      - { label: "Title", name: "title", widget: "string", hint: "Include a city or 'Lake Lanier' when it fits — it helps Google. This is the big heading at the top of the post." }
+      - { label: "Google Title (optional)", name: "seo_title", widget: "string", required: false, hint: "Shorter title for Google results, about 45 characters or less. Leave blank to use the Title." }
       - { label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD HH:mm:ss ZZ", hint: "Set a future date to schedule. The post goes live the morning after this date (8am ET rebuild)." }
       - { label: "Area / Topic", name: "city", widget: "select", required: false,
           options: ["Lake Lanier","Gainesville","Flowery Branch","Buford","Cumming","Milton","Alpharetta","Dawsonville","Dahlonega","Blue Ridge","Luxury","Land & Lots","Market Update"] }
-      - { label: "Short Description", name: "description", widget: "text", hint: "1–2 sentences. Shows on the blog page and in Google results." }
+      - { label: "Short Description", name: "description", widget: "text", hint: "1–2 sentences, 155 characters or less. Shows on the blog page and in Google results." }
       - { label: "Header Image (optional)", name: "image", widget: "image", required: false }
-      - { label: "Post", name: "body", widget: "markdown" }
+      - { label: "Post", name: "body", widget: "markdown", hint: "Don't start with a Heading 1 (#). The Title is already the page heading, so use Heading 2 for sections." }

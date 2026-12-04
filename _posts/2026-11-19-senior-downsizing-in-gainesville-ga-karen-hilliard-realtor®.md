@@ -1,13 +1,12 @@
 ---
 title: Senior Downsizing in Gainesville GA | Karen Hilliard REALTOR®
+seo_title: "Senior Downsizing in Gainesville, GA"
 date: 2026-11-19 11:22:00 -0500
 city: Gainesville
-description: Downsizing or helping aging parents sell a home in Gainesville, GA?
-  Karen Hilliard and The Legacy Team offer compassionate guidance, home
-  valuations, and a personalized 5-step transition plan.
+description: "Downsizing, or helping aging parents sell, in Gainesville, GA? Karen Hilliard and The Legacy Team offer caring guidance and a 5-step transition plan."
 image: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJT7XRO6rcJs2apbzm4KQJUeVdFrptjrme_ULljtgoKg&s=10
 ---
-# Senior Downsizing & Life Transitions in Gainesville, GA: Your Trusted Local Real Estate Team
+## Senior Downsizing & Life Transitions in Gainesville, GA: Your Trusted Local Real Estate Team
 
 *Helping Gainesville and Lake Lanier homeowners navigate their next chapter with confidence, compassion, and a personalized plan.*
 
