@@ -16,7 +16,7 @@ That’s where **Karen Hilliard Realtor – Keller Williams North Atlanta and Th
 
 Karen and her daughter, Britney Javens, work together as a mother-daughter real estate team helping homeowners buy, sell, downsize and transition throughout **North Atlanta and North Georgia**.
 
-[Visit Karen Hilliard Realtor – Keller Williams North Atlanta](https://northgaluxuryrealtor.com/index.html)
+[Visit Karen Hilliard Realtor – Keller Williams North Atlanta](https://northgaluxuryrealtor.com/)
 
 ## A North Georgia Realtor Who Is Downsizing Too
 
@@ -81,7 +81,7 @@ One of the biggest challenges for homeowners who want to downsize is finding the
 
 We serve clients throughout **Alpharetta, Milton, Cumming, Roswell, Johns Creek, Gainesville, Lake Lanier, Buford, Suwanee, Dawsonville, Braselton and surrounding North Georgia communities**, as well as buyers interested in areas such as **Blue Ridge, Ellijay and Blairsville**.
 
-[Explore North Atlanta & North Georgia Real Estate with Karen Hilliard](https://northgaluxuryrealtor.com/index.html)
+[Explore North Atlanta & North Georgia Real Estate with Karen Hilliard](https://northgaluxuryrealtor.com/)
 
 ## Should You Buy First or Sell First When Downsizing?
 
@@ -145,7 +145,7 @@ Whether you're searching for a **downsizing Realtor in North Atlanta, Baby Boome
 Karen Hilliard: 770-316-0788
 [khilliard@kw.com](mailto:khilliard@kw.com)
 
-[Visit Karen Hilliard's North Georgia Real Estate Website](https://northgaluxuryrealtor.com/index.html)
+[Visit Karen Hilliard's North Georgia Real Estate Website](https://northgaluxuryrealtor.com/)
 
 [Karen Hilliard Realtor – Keller Williams North Atlanta on Google](https://share.google/88d4b4UTDMrMBlYhu)
 
