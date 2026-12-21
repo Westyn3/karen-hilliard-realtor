@@ -120,3 +120,6 @@ Website: [www.northgaluxuryrealtor.com](http://www.northgaluxuryrealtor.com)
 *Proudly serving Gainesville, Lake Lanier, Flowery Branch, Oakwood, Cumming, Dawsonville, Alpharetta, and surrounding North Georgia communities.*
 
 **Your next chapter deserves the right team by your side.**
+
+
+**Related:** Comparing senior living communities or 55+ new construction? See the [North Atlanta Senior Living & 55+ New Construction guide](/north-atlanta-senior-living-55-plus.html), with hospital distances for each community, and the free [5-Step Transition Plan](/life-transitions.html).

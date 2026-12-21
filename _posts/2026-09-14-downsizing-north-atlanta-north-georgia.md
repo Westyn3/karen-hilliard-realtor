@@ -154,3 +154,6 @@ Karen Hilliard: 770-316-0788
 [Watch Our Downsizing & New Construction Journey](https://www.instagram.com/karen_hilliard/reel/DdSXN3LMygw/)
 
 **Serving North Atlanta and North Georgia, including Alpharetta, Cumming, Milton, Roswell, Johns Creek, Gainesville, Lake Lanier, Buford, Suwanee, Dawsonville, Braselton and surrounding communities.**
+
+
+**Related:** Comparing senior living communities or 55+ new construction? See the [North Atlanta Senior Living & 55+ New Construction guide](/north-atlanta-senior-living-55-plus.html), with hospital distances for each community, and the free [5-Step Transition Plan](/life-transitions.html).
