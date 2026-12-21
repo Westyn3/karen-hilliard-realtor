@@ -319,6 +319,16 @@
         });
       }
     }, true);
+    document.addEventListener('click', function(ev){
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href$=".pdf"]') : null;
+      if(a && typeof gtag === 'function'){
+        gtag('event', 'plan_download', {
+          link_url: a.href,
+          file_name: a.getAttribute('href'),
+          page_path: location.pathname
+        });
+      }
+    }, true);
   }catch(e){}
 })();
 </script>
